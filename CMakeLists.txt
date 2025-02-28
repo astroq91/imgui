@@ -29,10 +29,9 @@ add_library(ImGui STATIC
 
 target_include_directories(ImGui PUBLIC
     "."
-    ${Vulkan_INCLUDE_DIRS}
 )
 
 target_link_libraries(ImGui PRIVATE
     glfw
-    ${Vulkan_LIBRARIES}
+    Vulkan
 )
