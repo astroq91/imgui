@@ -33,5 +33,5 @@ target_include_directories(ImGui PUBLIC
 
 target_link_libraries(ImGui PRIVATE
     glfw
-    Vulkan
+    Volk
 )
