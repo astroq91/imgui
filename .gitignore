@@ -23,6 +23,12 @@ bin-int/
 **/*.vcxproj.filters
 **/*.vcxproj.user
 
+*.sln
+cmake_install.cmake
+ImGui.dir/
+Debug/
+CMakeFiles/
+
 ## Visual Studio artifacts
 .vs
 ipch
